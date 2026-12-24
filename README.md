@@ -2,6 +2,8 @@
 
 A beginner-friendly data analysis project that explores how India's CO2 emissions have changed since 1990 and how India compares with China, the USA, Germany and Brazil.
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Anurag-1308/India-CO2-Emissions-Analysis/blob/main/India_CO2_Emissions_Analysis.ipynb)
+
 ## Questions answered
 - How have total CO2 emissions changed in India and peer countries?
 - How do emissions per person compare?
