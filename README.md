@@ -34,6 +34,16 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Google Colab
 - GDP data is missing for 2023-2025, so the carbon-intensity chart ends in 2022.
 - The analysis covers only five countries and does not explain the causes of the trends.
 
+## Charts
+
+![Total emissions](total_emissions.png.png)
+
+![Emissions per person](per_capita.png.png)
+
+![Top emitters](top_emitters.png.png)
+
+![Emissions trend](emissions_trend.png.png)
+
 ## How to run
 Open the notebook in Google Colab and run all cells. No files need to be downloaded.
 
